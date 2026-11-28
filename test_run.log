@@ -1,0 +1,6 @@
+[2026-11-26 10:00:01] INFO: Starting test suite
+[2026-11-26 10:00:02] PASS: test_login_valid_user (120ms)
+[2026-11-26 10:00:05] FAIL: test_checkout_payment - AssertionError: Expected 200, got 500
+[2026-11-26 10:00:06] INFO: Retrying failed test...
+[2026-11-26 10:00:08] PASS: test_checkout_payment (450ms)
+[2026-11-26 10:00:09] FAIL: test_profile_upload - TimeoutError: Element not visible
