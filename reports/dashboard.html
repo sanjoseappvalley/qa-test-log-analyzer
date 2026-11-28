@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>QA Test Execution Dashboard</title>
+    <style>
+        body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 2rem; }
+        .container { max-width: 960px; margin: 0 auto; }
+        h1 { margin-bottom: 0.25rem; }
+        .subtitle { color: #94a3b8; margin-bottom: 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+        .card { background: #1e293b; border-radius: 10px; padding: 1.25rem; border: 1px solid #334155; }
+        .card-label { font-size: 0.85rem; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.05em; }
+        .card-value { font-size: 2rem; font-weight: 700; margin-top: 0.5rem; }
+        .pass { color: #4ade80; }
+        .fail { color: #f87171; }
+        .bar-container { background: #334155; border-radius: 999px; height: 14px; overflow: hidden; margin-bottom: 2rem; }
+        .bar-fill { background: #4ade80; height: 100%; width: 50.0%; transition: width 0.3s ease; }
+        table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 10px; overflow: hidden; }
+        th, td { text-align: left; padding: 0.9rem 1rem; border-bottom: 1px solid #334155; }
+        th { background: #020617; color: #94a3b8; font-size: 0.85rem; text-transform: uppercase; }
+        .error-cell { color: #fca5a5; font-family: monospace; font-size: 0.9rem; }
+        .empty-state { text-align: center; color: #4ade80; padding: 2rem; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>QA Test Execution Dashboard</h1>
+        <p class="subtitle">Source: report.json &bull; Pass Rate: <strong>50.0%</strong></p>
+
+        <div class="grid">
+            <div class="card"><div class="card-label">Total Tests</div><div class="card-value">4</div></div>
+            <div class="card"><div class="card-label">Passed</div><div class="card-value pass">2</div></div>
+            <div class="card"><div class="card-label">Failed</div><div class="card-value fail">2</div></div>
+            <div class="card"><div class="card-label">Slowest Passing</div><div class="card-value" style="font-size: 1.1rem;">test_checkout_payment (450ms)</div></div>
+        </div>
+
+        <div class="bar-container" title="Pass Rate: 50.0%">
+            <div class="bar-fill"></div>
+        </div>
+
+        <h2>Failure Breakdown</h2>
+        <table>
+            <thead>
+                <tr><th>Failed Test</th><th>Error Details</th></tr>
+            </thead>
+            <tbody>
+                
+            <tr>
+                <td><code>test_checkout_payment</code></td>
+                <td class="error-cell">AssertionError: Expected 200, got 500</td>
+            </tr>
+            
+
+            <tr>
+                <td><code>test_profile_upload</code></td>
+                <td class="error-cell">TimeoutError: Element not visible</td>
+            </tr>
+            
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

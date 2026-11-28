@@ -3,9 +3,3 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-
-# Generated report outputs
-reports/
-report.json
-report.md
-dashboard.html

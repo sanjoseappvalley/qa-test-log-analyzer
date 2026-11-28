@@ -1,0 +1,21 @@
+{
+  "summary": {
+    "passed": 2,
+    "failed": 2,
+    "total": 4
+  },
+  "failed_tests": [
+    {
+      "test": "test_checkout_payment",
+      "error": "AssertionError: Expected 200, got 500"
+    },
+    {
+      "test": "test_profile_upload",
+      "error": "TimeoutError: Element not visible"
+    }
+  ],
+  "slowest_passing_test": {
+    "test": "test_checkout_payment",
+    "duration_ms": 450
+  }
+}
